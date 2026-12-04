@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.cont {
+    margin: 0 auto;
+    padding: 20px 30px;
+    max-width: 1150px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 24px;
+    font-family: sans-serif;
+    color: #333;
+}
+
+header svg {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+}
